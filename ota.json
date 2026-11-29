@@ -1,8 +1,8 @@
 {
-  "version": "3.4.1",
-  "versionCode": 23,
+  "version": "3.4.3",
+  "versionCode": 25,
   "minApkCode": 22,
-  "sha256": "5ec396b9ae9d60e59905761f9a20f47e0f5c8270c50274c670d6932b7054c4a7",
-  "signature": "afgWy/cAi0tifVkdfEvb63ju3lG9PqwuqIOh3qyX7fBLCe51WoUJ3bZX7fwtTSq8NCX/aGI+p7Y0hDn1Wc56iq28/0nAU1MZX0a6NkmxuUX9rMeaLaqqAUIEt/VlEzSGA5Dw1Bg18+/uByb/ndFAQPOt771JBO+RiBlHMBN6jig9D1zBnvWbLUEuT5Rk6goj6PMusNGWrlwPbBje+PceHJvhzcP65UkI7+PwIqHwXouvxR5BaDxYboStM9ndpG15Glb2RQZNivZD6OQB4jRnmV6okQL5ILCmuHLBy9CKYfI2/cKKtdyIHNGutDMu/MgFxBp+rcmMXqk8bMcSpnIoZA==",
-  "notes": "Saya Music v3.4.1 Signed OTA Update"
+  "sha256": "d5db5259f0d35088ccba7b31e7be39a762ca1b5a94895c4dca1e88909f5742fe",
+  "signature": "TydKvGyiuJv9Yuq/w5daCH5KC/VG3mjg3rOL3thebzkqSQ7Cv+KFNJGMSmVmQ/+ImglGgPiNYNFE3n4cUwz/tAVWaRAcX8dr97FXqkpV3oq2PNns1U4D6KgeFKGOpZcVCbOdIUPK5lQosLtOqhoIR96L813CWI6voXcWpKn08S4+h3CJWYaWBPOiRPGY5ZenUsATPqXiq9NhC5ABTkTYHP421pX/UYxNQ1u6DUqvGKNWH2KKR6v1d+PAPdZi76mzBJHzxYnsDjOM5LCBvyhk9ucvd2V1IPCgm/SwuPJ/YuolXPEXskASCZqfrTTy4BgzPz+4y85lhUK3pqkedeu6gA==",
+  "notes": "Saya Music v3.4.3 Signed OTA Update"
 }
